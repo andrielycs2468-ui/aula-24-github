@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+}
+section {
+  margin: 30px auto;
+  width: 90%;
+}
+h1,
+p {
+  margin: 20px 0;
+  color: rebeccapurple;
+}
+table,
+th,
+tr,
+td {
+  border: 1px solid #000;
+}
+table {
+  width: 100%;
+}
